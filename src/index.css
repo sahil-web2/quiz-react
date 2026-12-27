@@ -1,0 +1,40 @@
+body{
+  background-color: #F5F7FB;
+  margin: 0;
+}
+
+
+span.right-corner{
+  border: 1 black solid;
+  width: 297px;
+  height: 325px;
+  border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+  background-color: #DEEBF8;
+}
+
+.page{
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+.right-corner{
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: clamp(240px,35vw,500px);
+  height: auto;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.left-corner{
+  position: absolute;
+  bottom: -70px;
+  left: -80px;
+  width: clamp(240px,35vw,500px);
+  height: auto;
+  pointer-events: none;
+  z-index: -1;
+}
