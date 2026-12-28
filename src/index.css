@@ -1,6 +1,7 @@
 body{
   background-color: #F5F7FB;
   margin: 0;
+  font-family: 'karla',sans-serif;
 }
 
 
@@ -37,4 +38,141 @@ span.right-corner{
   height: auto;
   pointer-events: none;
   z-index: -1;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #293264;
+  gap: 0.437em;
+  
+}
+
+
+.content > h1 , .content > p{
+  margin: 0;
+}
+
+
+.content > p{
+  font-family: "Inter" ,sans-serif;
+}
+
+ button{
+  background-color: #4D5B9E;
+  color: #F5F7FB;
+  font-family: "Inter" ,sans-serif;
+  border: none;
+  padding: 1em 1.75em;
+  border-radius: 13px;
+  margin-top: 1.375em;
+  width: 100%;
+  max-width: 193px;
+  height: auto;
+}
+
+form{
+  padding: 25px 55px 0px 55px;
+}
+form > .question-container > p.question {
+  color: #293264;
+  font-family: "Karla" , sans-serif;
+  font-weight: bold;
+  margin: 0;
+  font-size: 0.8125rem;
+}
+
+input[type="radio"]{
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+label{
+  border: 0.79px #4D5B9E solid;
+  border-radius: 7.94px;
+  padding: 4px 16px;
+  font-size: 0.625em;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* label:hover{
+  transform: scale(1.08);
+  background-color: #D6DBF5;
+}
+
+label:active , label:focus{
+  background-color: #D6DBF5;
+} */
+
+label:has(input[type="radio"]:checked) {
+  color: #2563eb;
+  background-color: #D6DBF5;
+}
+
+label.wrong{
+  background-color: #F8BCBC;
+  color: #293264;
+}
+
+label.correct{
+  background-color: #94D7A2;
+  color: #293264;
+}
+
+
+.option-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 10px;
+  align-items: center;
+  padding: 14px;
+  gap: 10px;
+}
+
+.submit-btn{
+  width: 100%;
+  max-width: 193px;
+  display: block;
+  margin: 0 auto;
+}
+
+.error-wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.error-wrapper > h2{
+  margin: 0;
+}
+
+.new-game-wrapper{
+ display: flex;
+  width: 100%; /* Forces it to take the full width of .content */
+  align-items: center;
+  margin-bottom: 25px;
+  justify-content: center;
+  gap: 1em;
+}
+
+.new-game-wrapper > p{
+  font-size: 13px;
+  font-family: "Inter" ,sans-serif;
+  font-weight: bold;
+  margin: 0;
+}
+
+.new-game-wrapper button{
+  width: 100%;
+  max-width: 105px;
+  height: auto;
+  padding: 8px 14px;
+  margin: 0;
 }
