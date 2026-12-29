@@ -158,6 +158,9 @@ export default function Main(){
                         {isSubmitted && <p>You scored <span className={score <= 2 ? "bad-score" : "good-score"}>{score}</span>/5 correct answer</p>}
                         {isSubmitted && <button onClick={newGame}>Play Again</button>}
                     </div>
+                    <div className="sr-only" aria-live="polite" aria-automatic="true">
+                        {isSubmitted ? `Quiz completed! You scored ${score} out of 5` :""}
+                    </div>
                 </>
             )
                 
