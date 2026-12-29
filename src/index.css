@@ -2,6 +2,7 @@ body{
   background-color: #F5F7FB;
   margin: 0;
   font-family: 'karla',sans-serif;
+  
 }
 
 
@@ -33,7 +34,7 @@ span.right-corner{
 .left-corner{
   position: absolute;
   bottom: -70px;
-  left: -80px;
+  left: -70px;
   width: clamp(240px,35vw,500px);
   height: auto;
   pointer-events: none;
@@ -225,5 +226,9 @@ hr {
   }
   .option-wrapper{
     padding: 2px;
+  }
+  .left-corner{
+  bottom: -200px;
+  left: -90px;
   }
 }
