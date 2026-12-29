@@ -154,8 +154,9 @@ label.correct{
 
 .new-game-wrapper{
  display: flex;
-  width: 100%; /* Forces it to take the full width of .content */
+  /* width: 100%;  */
   align-items: center;
+  flex-direction: column;
   margin-bottom: 25px;
   justify-content: center;
   gap: 1em;
@@ -176,6 +177,12 @@ label.correct{
   margin: 0;
 }
 
+.bad-score{
+  color: #EF4444;
+}
+.good-score{
+  color: #10B981;
+}
 hr {
   border: 1px solid #DBDEF0;
   margin: 15px auto;

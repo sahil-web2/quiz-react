@@ -155,7 +155,7 @@ export default function Main(){
                         {!isSubmitted && <button className="submit-btn" >Submit Answers</button>}
                     </form>
                     <div className="new-game-wrapper">
-                        {isSubmitted && <p>You scored {score}/5 correct answer</p>}
+                        {isSubmitted && <p>You scored <span className={score <= 2 ? "bad-score" : "good-score"}>{score}</span>/5 correct answer</p>}
                         {isSubmitted && <button onClick={newGame}>Play Again</button>}
                     </div>
                 </>
