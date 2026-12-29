@@ -99,6 +99,7 @@ export default function Main(){
                 </label> 
             })}
             </div>
+            {index < questionArr.length-1 && <hr/>}
         </div>
 })    
 
